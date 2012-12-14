@@ -51,7 +51,7 @@ handlers:
 - url: /.*
   script: ploverdojo.app
 ```
-This will tell GAE that URLs containing ploverdojo.appspot.com/assets should point to ~/assets in our project. Similarly, with css and js. The last handler will catch all URLs not caught by the previous handlers and use [ploverdojo.py](https://github.com/cyanos/ploverdojo/wiki/~%5Cploverdojo.py/_edit) to handle it.
+This will tell GAE that URLs containing ploverdojo.appspot.com/assets should point to ~/assets in our project. Similarly, with css and js. The last handler will catch all URLs not caught by the previous handlers and use [ploverdojo.py](https://github.com/cyanos/ploverdojo/wiki/~%5Cploverdojo.py) to handle it.
 
 ### Optional Elements
 
