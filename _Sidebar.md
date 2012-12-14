@@ -2,8 +2,7 @@ Plover Dojo Wiki
 ================
 [[Home]]
 
-Users
------
+### Users
 [[FAQ]]
 
 Developers
