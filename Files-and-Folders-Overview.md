@@ -11,7 +11,7 @@ Here's a listing of files and folders that have a wiki page containing detailed 
 - [ ~\templates\ ](https://github.com/cyanos/ploverdojo/wiki/~%5Ctemplates%5C)
 - [ ~\templates\ploverdojo.html ](https://github.com/cyanos/ploverdojo/wiki/~%5Ctemplates%5Cploverdojo.html)
 - [ ~\ ](https://github.com/cyanos/ploverdojo/wiki/~%5C)
-- [ ~\README.md ](https://github.com/cyanos/ploverdojo/wiki/~%5README.md)
-- [ ~\app.yaml ](https://github.com/cyanos/ploverdojo/wiki/~%5app.yaml)
-- [ ~\ploverdojo.py ](https://github.com/cyanos/ploverdojo/wiki/~%5ploverdojo.py)
+- [ ~\README.md ](https://github.com/cyanos/ploverdojo/wiki/~%5CREADME.md)
+- [ ~\app.yaml ](https://github.com/cyanos/ploverdojo/wiki/~%5Capp.yaml)
+- [ ~\ploverdojo.py ](https://github.com/cyanos/ploverdojo/wiki/~%5Cploverdojo.py)
 
