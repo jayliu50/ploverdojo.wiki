@@ -4,7 +4,7 @@ Here's a listing of files and folders that have a wiki page containing detailed 
 
 - [ ~\assets\ ](https://github.com/cyanos/ploverdojo/wiki/~%5Cassets%5C)
 - [ ~\css\ ](https://github.com/cyanos/ploverdojo/wiki/~%5Ccss%5C)
-- [ ~\css\plover.css ](https://github.com/cyanos/ploverdojo/wiki/~%5Ccss%5Cploverdojo.css)
+- [ ~\css\ploverdojo.css ](https://github.com/cyanos/ploverdojo/wiki/~%5Ccss%5Cploverdojo.css)
 - [ ~\js\ ](https://github.com/cyanos/ploverdojo/wiki/~%5Cjs%5C)
 - [ ~\js\lib\ ](https://github.com/cyanos/ploverdojo/wiki/~%5Cjs%5Clib%5C)
 - [ ~\js\plumb.js ](https://github.com/cyanos/ploverdojo/wiki/~%5Cjs%5Cplumb.js)
