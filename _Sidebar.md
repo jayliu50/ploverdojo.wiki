@@ -1,4 +1,4 @@
-Plover Dojo Wiki
+Wiki Quick Links
 ================
 **Users**<br />
 [[FAQ]]
