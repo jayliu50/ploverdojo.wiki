@@ -1,4 +1,4 @@
-This is a required App Engine configuration file. It contains information about which handler scripts to associate with specific URLs. It also makes certain libraries available to the webapp.
+This is a required Google App Engine(GAE) configuration file. It contains information about which handler scripts to associate with specific URLs. It also makes certain libraries available to the webapp.
 
 Code Details
 ------------
@@ -6,19 +6,19 @@ Code Details
 
         application: ploverdojo
 
-* (required) We can include a version specifier so App Engine can do a little version control. But since we're using git/github for our vcs, we don't really need to worry about this. We only add the following because it's required:
+* (required) We can include a version specifier so GAE can do a little version control. But since we're using git/github for our VCS, we don't really need to worry about this. We only add the following because it's required:
 
         version: 1
 
-* (required) To use the Python 2.7 runtime environment in Google App Engine, we add:
+* (required) To use the Python 2.7 runtime environment in GAE, we add:
 
         runtime: python27
 
-* (required) The following will indicate which version of the API for our runtime environment is used by our app. Right now, there is only one for python27 :-p:
+* (required) The following will indicate which version of the API for the python27 runtime environment is used by our app. At the time of this writing, there is only one version for the python27 runtime environment, so it's pretty pointless albeit required :-p:
 
         api_version: 1
 
-* (required) This will configure our application to use concurrent request, which is required to be true for Python 2.7 applications:
+* (required) This will configure our application to use concurrent requests, which is required to be true given our configuration:
 
         threadsafe: true
 
@@ -37,7 +37,7 @@ Code Details
         - url: /.*
           script: ploverdojo.app
 
-    This will tell App Engine that URLs containing ploverdojo.appspot.com/assets should point to ~/assets in our project. Similarly, with css and js. The last handler will catch all URLs not caught by the previous handlers and use ploverdojo.py to handle it.
+    This will tell GAE that URLs containing ploverdojo.appspot.com/assets should point to ~/assets in our project. Similarly, with css and js. The last handler will catch all URLs not caught by the previous handlers and use ploverdojo.py to handle it.
 
 * Libraries:
 
@@ -49,10 +49,10 @@ Code Details
 
 Helpful Links
 -------------
-Specific to GAE:
-* [ Google App Engine's Getting Started Tutorial ](https://developers.google.com/appengine/docs/python/gettingstartedpython27/helloworld)
-* [ app.yaml Reference ](https://developers.google.com/appengine/docs/python/config/appconfig)
+Information on the app.yaml file:
+* [ GAE's "Getting Started" tutorial ](https://developers.google.com/appengine/docs/python/gettingstartedpython27/helloworld)
+* [ app.yaml reference ](https://developers.google.com/appengine/docs/python/config/appconfig)
 
-Specific to YAML:
-* [ Official YAML Site ](http://www.yaml.org/)
+Information on the YAML markup language:
+* [ Official YAML site ](http://www.yaml.org/)
 * [ Wikipedia page for YAML ](http://en.wikipedia.org/wiki/YAML)
