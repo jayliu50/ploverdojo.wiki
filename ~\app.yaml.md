@@ -7,37 +7,37 @@ Code Details
 
 #### Application Identifier
 To associate the webapp to the URL [ploverdojo.appspot.com](http://ploverdojo.appspot.com/), we add:
-```yml
+```yaml
 application: ploverdojo
 ```
 
 #### Version Specifier
 We can include a version specifier so GAE can do a little version control. But since we're using git/github for our VCS, we don't really need to worry about this. We only add the following because it's required:
-```yml
+```yaml
 version: 1
 ```
 
 #### Runtime Environment
 To use the Python 2.7 runtime environment in GAE, we add:
-```yml
+```yaml
 runtime: python27
 ```
 
 #### API Version
 The following will indicate which version of the API for the python27 runtime environment is used by our app. At the time of this writing, there is only one version for the python27 runtime environment, so it's pretty pointless albeit required :-p:
-```yml
+```yaml
 api_version: 1
 ```
 
 #### Threadsafe
 This will configure our application to use concurrent requests, which is required to be true given our configuration:
-```yml
+```yaml
 threadsafe: true
 ```
 
 #### Handlers
 This tells the webapp how certain URLs should be handled:
-```yml
+```yaml
 handlers:
 - url: /assets
   static_dir: assets
@@ -56,7 +56,7 @@ This will tell GAE that URLs containing ploverdojo.appspot.com/assets should poi
 ### Optional Elements
 
 #### Libraries:
-```yml
+```yaml
 libraries:
 - name: jinja2
   version: latest
