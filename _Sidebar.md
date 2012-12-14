@@ -5,12 +5,9 @@ Plover Dojo Wiki
 ### Users
 [[FAQ]]
 
-###### Developers
+**Developers**<br />
 [[Developer's Guide]]<br />
 [[Files and Folders Overview]]<br />
 [[Roadmap]]
 
-{{{{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
-}}}}}}
+$$2^3$$
