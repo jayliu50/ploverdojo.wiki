@@ -1,1 +1,58 @@
-put detailed info here.
+This is a required App Engine configuration file. It contains information about which handler scripts to associate with specific URLs. It also makes certain libraries available to the webapp.
+
+Code Details
+------------
+* (required) To associate the webapp to the URL [ploverdojo.appspot.com](http://ploverdojo.appspot.com/), we add:
+
+        application: ploverdojo
+
+* (required) We can include a version specifier so App Engine can do a little version control. But since we're using git/github for our vcs, we don't really need to worry about this. We only add the following because it's required:
+
+        version: 1
+
+* (required) To use the Python 2.7 runtime environment in Google App Engine, we add:
+
+        runtime: python27
+
+* (required) The following will indicate which version of the API for our runtime environment is used by our app. Right now, there is only one for python27 :-p:
+
+        api_version: 1
+
+* (required) This will configure our application to use concurrent request, which is required to be true for Python 2.7 applications:
+
+        threadsafe: true
+
+* (required) Handlers! This tells the webapp how certain URLs should be handled:
+ 
+        handlers:
+        - url: /assets
+          static_dir: assets
+
+        - url: /css
+          static_dir: css
+
+        - url: /js
+          static_dir: js
+
+        - url: /.*
+          script: ploverdojo.app
+
+    This will tell App Engine that URLs containing ploverdojo.appspot.com/assets should point to ~/assets in our project. Similarly, with css and js. The last handler will catch all URLs not caught by the previous handlers and use ploverdojo.py to handle it.
+
+* Libraries:
+
+        libraries:
+        - name: jinja2
+          version: latest
+
+    This will make the jinja2 templating library available for us to use.
+
+Helpful Links
+-------------
+Specific to GAE:
+* [ Google App Engine's Getting Started Tutorial ](https://developers.google.com/appengine/docs/python/gettingstartedpython27/helloworld)
+* [ app.yaml Reference ](https://developers.google.com/appengine/docs/python/config/appconfig)
+
+Specific to YAML:
+* [ Official YAML Site ](http://www.yaml.org/)
+* [ Wikipedia page for YAML ](http://en.wikipedia.org/wiki/YAML)
