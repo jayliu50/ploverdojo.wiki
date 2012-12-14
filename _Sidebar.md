@@ -6,4 +6,5 @@ Wiki Quick Links
 **Developers**<br />
 [[Developer's Guide]]<br />
 [[Files and Folders Overview]]<br />
-[[Roadmap]]
+[[Roadmap]]<br />
+[[Wiki Guide]]
