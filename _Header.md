@@ -1,2 +1,1 @@
-Plover Dojo Wiki
-================
+# Plover Dojo Wiki
