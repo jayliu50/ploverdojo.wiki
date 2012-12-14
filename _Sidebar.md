@@ -5,7 +5,7 @@ Plover Dojo Wiki
 **Users**
 [[FAQ]]
 
-**Developers**<br />
-* [[Developer's Guide]]<br />
-* [[Files and Folders Overview]]<br />
+**Developers**
+* [[Developer's Guide]]
+* [[Files and Folders Overview]]
 * [[Roadmap]]
