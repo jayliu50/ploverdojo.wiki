@@ -3,9 +3,11 @@ Plover Dojo Wiki
 [[Home]]
 
 **Users**
+***
 [[FAQ]]
 
 **Developers**
-* [[Developer's Guide]]
-* [[Files and Folders Overview]]
-* [[Roadmap]]
+***
+[[Developer's Guide]]<br />
+[[Files and Folders Overview]]<br />
+[[Roadmap]]
