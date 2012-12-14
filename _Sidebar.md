@@ -2,12 +2,10 @@ Plover Dojo Wiki
 ================
 [[Home]]
 
-**Users**
-***
+**Users**<br />
 [[FAQ]]
 
-**Developers**
-***
+**Developers**<br />
 [[Developer's Guide]]<br />
 [[Files and Folders Overview]]<br />
 [[Roadmap]]
