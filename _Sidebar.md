@@ -1,7 +1,5 @@
 Plover Dojo Wiki
 ================
-[[Home]]
-
 **Users**<br />
 [[FAQ]]
 
