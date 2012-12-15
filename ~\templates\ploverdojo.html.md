@@ -1,6 +1,19 @@
 This is the Jinja2 HTML template for the main landing page for Plover Dojo. At the time of this writing, we are trying to mimic the following concept map created by Mirabai and Mel Chua for navigation:
 ![Plover Concept Map](http://stenoknight.com/plover/stenoconcepts.png)
 
+<br />
+
+File Dependencies
+-----------------
+### Files that this file needs
+* [[ ~\css\ploverdojo.css ]]
+* [[ ~\js\plumb.js ]]
+
+### Files that need this file
+* [[ ~\ploverdojo.py ]]
+
+<br />
+
 Code Details
 ------------
 ### Basic HTML5 Skeleton
@@ -105,6 +118,8 @@ That should give us something like
 </html>
 ```
 
+<br />
+
 Helpful Links
 -------------
 ### HTML
@@ -118,13 +133,3 @@ Helpful Links
 
 ### Code Tools
 * [ HTML Tidy ](http://www.w3.org/People/Raggett/tidy/)
-
-
-File Dependencies
------------------
-### Files that this file needs
-* [[ ~\css\ploverdojo.css ]]
-* [[ ~\js\plumb.js ]]
-
-### Files that need this file
-* [[ ~\ploverdojo.py ]]
