@@ -1,5 +1,17 @@
 This is a required Google App Engine(GAE) configuration file. It contains information about which handler scripts to associate with specific URLs. It also makes certain libraries available to the webapp.
 
+<br />
+
+File Dependencies
+-----------------
+### Files that this file needs
+* [[ ~/ploverdojo.py ]]
+
+### Files that need this file
+* None
+
+<br />
+
 Code Details
 ------------
 
@@ -62,6 +74,8 @@ libraries:
   version: latest
 ```
 This will make the jinja2 templating library available for us to use.
+
+<br />
 
 Helpful Links
 -------------
