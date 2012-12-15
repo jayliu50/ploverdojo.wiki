@@ -15,3 +15,5 @@ Here's a listing of files and folders that have a wiki page containing detailed 
 - [ ~\app.yaml ](https://github.com/cyanos/ploverdojo/wiki/~%5Capp.yaml)
 - [ ~\ploverdojo.py ](https://github.com/cyanos/ploverdojo/wiki/~%5Cploverdojo.py)
 
+Here is a listing of detailed info for varios pages:
+* [[ Landing Page ]]
