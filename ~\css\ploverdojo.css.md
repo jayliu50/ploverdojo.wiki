@@ -1,5 +1,13 @@
 This is the style sheet for the main landing page of Plover Dojo. 
 
+File Dependencies
+-----------------
+### Files that this file needs
+* None
+
+### Files that need this file
+* [[ ~\templates\ploverdojo.html ]]
+
 Code Details
 ------------
 We first create styles for all the topics. We select all elements with the `.` class selector 
@@ -58,12 +66,3 @@ Helpful Links
 
 ### Usability
 * [Usability Guidelines](http://www.usability.gov/)
-
-
-File Dependencies
------------------
-### Files that this file needs
-* None
-
-### Files that need this file
-* [[ ~\templates\ploverdojo.html ]]
