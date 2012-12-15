@@ -118,3 +118,13 @@ Helpful Links
 
 ### Code Tools
 * [ HTML Tidy ](http://www.w3.org/People/Raggett/tidy/)
+
+
+File Dependencies
+-----------------
+### Files that this file needs
+* [[ ~\css\ploverdojo.css ]]
+* [[ ~\js\plumb.js ]]
+
+### Files that need this file
+* [[ ~\ploverdojo.py ]]
