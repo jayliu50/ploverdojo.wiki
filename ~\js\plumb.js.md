@@ -1,5 +1,7 @@
 This is the script that will use jsPlumb--which in turn will use jQuery and jQuery UI--to connect our topic DOM elements with pretty lines so we can mimic the concept map created by Mirabai and Mel Chua.
 
+<br />
+
 File Dependencies
 -----------------
 ### Files that this file needs
@@ -7,6 +9,8 @@ File Dependencies
 
 ### Files that need this file
 * [[ ~\templates\ploverdojo.html ]]
+
+<br />
 
 Code Detail
 -----------
@@ -48,6 +52,8 @@ The start connecting elements to each other
   });
 ```
 Make sure to apply the correct style for the appropriate type of lines
+
+<br />
 
 Helpful Links
 -------------
