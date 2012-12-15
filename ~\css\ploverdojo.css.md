@@ -1,5 +1,7 @@
 This is the style sheet for the main landing page of Plover Dojo. 
 
+<br />
+
 File Dependencies
 -----------------
 ### Files that this file needs
@@ -7,6 +9,8 @@ File Dependencies
 
 ### Files that need this file
 * [[ ~\templates\ploverdojo.html ]]
+
+<br />
 
 Code Details
 ------------
@@ -55,6 +59,8 @@ Then we select each individual topic and position them where we want them to app
   top:###px;
 }
 ```
+
+<br />
 
 Helpful Links
 -------------
