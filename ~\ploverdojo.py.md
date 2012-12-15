@@ -1,5 +1,13 @@
 This is the main handler for our webapp. Our [app.yaml](https://github.com/cyanos/ploverdojo/wiki/~%5Capp.yaml) configuration file tells GAE to direct requests to [ploverdojo.appspot.com](http://ploverdojo.appspot.com/) to be handled by this file.
 
+File Dependencies
+-----------------
+### Files that this file needs
+* [[ ~\app.yaml ]]
+
+### Files that need this file
+* [[ ~\templates\ploverdojo.html ]]
+
 Code Details
 ------------
 ### Import stuff we want
@@ -42,4 +50,3 @@ Helpful Links
 ### Users Service
 * [ GAE's "Getting Started" tutorial ](https://developers.google.com/appengine/docs/python/gettingstartedpython27/usingusers)
 * [ The Users API reference ](https://developers.google.com/appengine/docs/python/users/)
-
