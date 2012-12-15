@@ -1,5 +1,7 @@
 This is the main handler for our webapp. Our [app.yaml](https://github.com/cyanos/ploverdojo/wiki/~%5Capp.yaml) configuration file tells GAE to direct requests to [ploverdojo.appspot.com](http://ploverdojo.appspot.com/) to be handled by this file.
 
+<br />
+
 File Dependencies
 -----------------
 ### Files that this file needs
@@ -7,6 +9,8 @@ File Dependencies
 
 ### Files that need this file
 * [[ ~\templates\ploverdojo.html ]]
+
+<br />
 
 Code Details
 ------------
@@ -39,6 +43,8 @@ def render_template(template, **template_values):
     # render the html template with th given dictionary
     return t.render(template_values)
 ```
+
+<br />
 
 Helpful Links
 -------------
