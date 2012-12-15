@@ -5,7 +5,7 @@ This is a required Google App Engine(GAE) configuration file. It contains inform
 File Dependencies
 -----------------
 ### Files that this file needs
-* [[ ~/ploverdojo.py ]]
+* [[ ~\ploverdojo.py ]]
 
 ### Files that need this file
 * None
